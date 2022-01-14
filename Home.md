@@ -16,6 +16,7 @@ Love all kinds of sports and musics.
 
 ### Journals 
 
+[Account Setup](https://github.com/bcb420-2022/Ruicong_Zong.wiki.git)
 
 
 
