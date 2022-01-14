@@ -14,5 +14,8 @@ ruicong.zong@mail.utronto.ca
 
 Love all kinds of sports and musics. 
 
+### Journals 
+
+
 
 
