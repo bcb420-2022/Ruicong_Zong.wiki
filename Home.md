@@ -2,6 +2,8 @@ Welcome to the Ruicong_Zong wiki!
 
 This is the place I put all my journals for BCB420.
 
+The purpose of this journal is to documents the working progress of BCB420, questions, findings, outcomes, etc. 
+
 ### Contact Info 
 
 ruicong.zong@mail.utronto.ca
