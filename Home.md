@@ -1,2 +1,3 @@
 Welcome to the Ruicong_Zong wiki!
-This is Rico 
+
+This is the place I put all my journals for BCB420.
