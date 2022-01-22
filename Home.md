@@ -1,4 +1,3 @@
-[aaa](https://github.com/bcb420-2022/Ruicong_Zong.wiki.git)
 Welcome to the Ruicong_Zong wiki!
 
 This is the place where I put all my journals for BCB420.
