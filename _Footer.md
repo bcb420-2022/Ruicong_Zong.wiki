@@ -1,1 +1,1 @@
-https://bcb420-2022.github.io/General_course_prep/wiki.html#copyright
+This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
